@@ -1,5 +1,5 @@
 import { CatalogRepository } from '../domain/catalog';
-import { AppError } from '../domain/errors';
+import { AppError } from './errors/errors';
 
 export class CatalogService {
   constructor(private readonly repo: CatalogRepository) {}

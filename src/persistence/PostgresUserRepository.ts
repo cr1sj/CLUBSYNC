@@ -1,5 +1,5 @@
 import { Pool } from 'pg';
-import { AppError } from '../domain/errors';
+import { AppError } from '../application/errors/errors';
 import { Role, User, UserRepository } from '../domain/user';
 
 const COLS = `id, name, email, password_hash AS "passwordHash", role`;

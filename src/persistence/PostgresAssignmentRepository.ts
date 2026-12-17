@@ -1,6 +1,6 @@
 import { Pool } from 'pg';
 import { Assignment, AssignmentRepository, NewAssignment } from '../domain/assignment';
-import { AppError } from '../domain/errors';
+import { AppError } from '../application/errors/errors';
 
 const COLUMNS = `id, club_id AS "clubId", room_id AS "roomId",
   day_of_week AS "dayOfWeek", start_hour AS "startHour"`;

@@ -22,3 +22,5 @@ CREATE TABLE enrollments(club_id INT REFERENCES clubs(id),
   student_id INT REFERENCES users(id), PRIMARY KEY (club_id, student_id));
 INSERT INTO rooms(name,capacity) VALUES ('Aula 101',30),('Aula 102',25),('Laboratorio',20);
 INSERT INTO clubs(name,capacity) VALUES ('Club de Robótica',20),('Club de Ajedrez',15);
+
+select * from clubs;

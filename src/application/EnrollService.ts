@@ -1,4 +1,4 @@
-import { AppError } from '../domain/errors';
+import { AppError } from './errors/errors';
 import { EnrollmentRepository } from '../domain/enrollment';
 
 export class EnrollService {

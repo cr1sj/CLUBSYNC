@@ -1,7 +1,7 @@
 import bcrypt from 'bcryptjs';
 import jwt from 'jsonwebtoken';
 import { jwtSecret } from '../config';
-import { AppError } from '../domain/errors';
+import { AppError } from './errors/errors';
 import { Role, UserRepository } from '../domain/user';
 
 export class AuthService {

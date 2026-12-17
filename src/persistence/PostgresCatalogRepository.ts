@@ -1,6 +1,6 @@
 import { Pool } from 'pg';
 import { CatalogRepository, Club, Room, ScheduleItem } from '../domain/catalog';
-import { AppError } from '../domain/errors';
+import { AppError } from '../application/errors/errors';
 
 export class PostgresCatalogRepository implements CatalogRepository {
   constructor(private readonly pool: Pool) {}

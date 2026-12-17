@@ -1,5 +1,5 @@
 import { Pool } from 'pg';
-import { AppError } from '../domain/errors';
+import { AppError } from '../application/errors/errors';
 import { OptionResult, Survey, SurveyRepository, SurveyWithOptions } from '../domain/survey';
 
 export class PostgresSurveyRepository implements SurveyRepository {

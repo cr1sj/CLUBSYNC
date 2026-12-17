@@ -1,6 +1,6 @@
 import { Pool } from 'pg';
 import { ClubInfo, EnrollmentRepository } from '../domain/enrollment';
-import { AppError } from '../domain/errors';
+import { AppError } from '../application/errors/errors';
 
 export class PostgresEnrollmentRepository implements EnrollmentRepository {
   constructor(private readonly pool: Pool) {}

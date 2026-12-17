@@ -1,4 +1,4 @@
-import { AppError } from '../domain/errors';
+import { AppError } from './errors/errors';
 import { SurveyRepository } from '../domain/survey';
 
 const isInt = (v: unknown): v is number => Number.isInteger(v);
